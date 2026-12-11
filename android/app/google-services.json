@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571407683747",
+    "project_id": "planti-346e0",
+    "storage_bucket": "planti-346e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571407683747:android:2194fdb474ff99ff392f16",
+        "android_client_info": {
+          "package_name": "com.example.planti_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAveyj0Selcv33mC-LzVUA2GbOxAuwlejY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
